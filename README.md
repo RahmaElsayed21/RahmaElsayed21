@@ -13,7 +13,7 @@ Open to junior data analyst and data science roles, and to freelance data work.
 | [Financial Anomaly Detection](https://github.com/RahmaElsayed21/financial-anomaly-detection) | Unsupervised anomaly detection over 217k financial transactions, comparing EllipticEnvelope, Local Outlier Factor and One-Class SVM. | Python, scikit-learn |
 | [Boston Housing Price Prediction](https://github.com/RahmaElsayed21/boston-housing-price-prediction) | Regression on house prices, comparing Decision Tree, Random Forest and XGBoost, then tuning XGBoost to R² 0.909. SHAP for interpretation. | Python, scikit-learn, XGBoost, SHAP |
 | [Customer Churn Analysis](https://github.com/RahmaElsayed21/customer-churn-analysis) | Profiling and cleaning a 7,043-customer telecom churn dataset. | Python, pandas |
-| [GIS Practical Analysis](https://github.com/RahmaElsayed21/gis-practical-analysis) | Reading and plotting shapefile, KML and GeoJSON layers with GeoPandas, and checking their coordinate systems. | Python, GeoPandas, Fiona |
+| [Geospatial Analysis](https://github.com/RahmaElsayed21/gis-practical-analysis) | Reading and plotting shapefile, KML and GeoJSON layers with GeoPandas, and checking their coordinate systems. | Python, GeoPandas, Fiona |
 
 ## Skills
 
